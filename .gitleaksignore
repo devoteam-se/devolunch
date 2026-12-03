@@ -1,0 +1,7 @@
+# Fingerprints accepted as baseline by the Dec-2026 historical sweep
+# (InfoSecHub #118). Each line is a gitleaks fingerprint already
+# documented in the ISMS Document "Accepted secret-scan exceptions".
+# New lines require a matching row there — do NOT add entries
+# without opening a Case first.
+
+c7dcfa44e7d4946483425fb0c277484c0191008f:server/src/slack.ts:slack-webhook-url:4
